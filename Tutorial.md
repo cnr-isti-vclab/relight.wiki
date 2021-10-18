@@ -1,3 +1,8 @@
+# New dataset
+
+File->New and select the folder with the images to be processed.
+You can save a project (.relight).
+
 # White Balance
 
 A correct white balance in the image set should really be established before capturing the images.
