@@ -1,7 +1,7 @@
 # White Balance
 
 A correct white balance in the image set should really be established before capturing the images.
-If I implemented this function you could actually make minor adjustments using Relight. I will sooner or later.
+If I had implemented this function you could actually make minor adjustments using Relight. I will, sooner or later.
 
 # Light Directions
 
