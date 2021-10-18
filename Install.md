@@ -10,8 +10,9 @@ where you select your system, pick the latest commit and download the executable
 You  might want to install **Python** (version 3.something) and a few Python packages (**opencv-python**, **sklearn** and **pyvips*) for some of the features such as computing normals and web friendly format.
 
 ## Windows
-
-The system will ask for a reboot, but it is not really needed.
+Unzip the windows portable and you can run the relight.exe, you might need to install the vc_redist.x64.exe and the system will ask for a reboot, but it is not really needed.
+If you installed python, you need to set the path of the executable in the File->Preferences->Scripts dialog, to find the exe location
+open a terminal (Command Prompt) and type `where python`
 
 ## Mac
 
