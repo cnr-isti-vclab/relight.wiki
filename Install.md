@@ -21,21 +21,16 @@ To properly install pyvips you also need to install the libvips executable from 
 
 ## Mac
 
-Extract zip
-Move "relight.app" to Application folder
-Right click on relight.app ➡️ Show package content (🇫🇷 : Afficher les contenus du paquet)
-Navigate to Content
-Right click on "Macos" folder ➡️ New terminal at folder
-_ (🇫🇷 : Nouveau terminal au dossier)
+* extract zip
+* move "relight.app" to Application folder
+* right click on _relight.app_,  _Show package content_ (🇫🇷 : Afficher les contenus du paquet)
+* navigate to _Content_ 
+* right click on _Macos_ folder, _New terminal at folder_ (🇫🇷 : Nouveau terminal au dossier)
 
-Enter : chmod +x relight
-Open MacOS folder, open "relight". It will say that it's not from a certified developper
-Open System Preferences panel ➡️ Security ➡️ Open anyway in "General" tab.
-Close everything, you should be able now to open relight.app directly from the Application folder.
-
-You might have some permissions problem, here is it how to solve the issue:
-
-https://support.apple.com/en-gb/guide/mac-help/mh40616/mac
+* in the terminal write  `sudo chmod +x relight`
+* open MacOS folder then open _relight_, it will say that it's not from a certified developer (I am not, infact...)
+* open _System Preferences_ panel -> _Security_ -> _Open anyway_ in _General_ tab.
+* close everything, you should be able now to open relight.app directly from the Application folder.
 
 ## Linux
 
