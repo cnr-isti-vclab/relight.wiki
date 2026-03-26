@@ -1,4 +1,4 @@
-# How to calibrate an RTI dome's light positions - to make a .dome file
+# Making a .dome file
 ## Create a project for this calibration
 Start relightlab and click **New project**.
 
@@ -35,7 +35,7 @@ When you click the third point it will show its calculated perimeter.
 
 If it looks good press the OK button on the bottom-right and it will process:
 
-<img width="2048" height="309" alt="processing-sphere" src="https://github.com/user-attachments/assets/70a912ea-f18b-4316-b053-a595afcf9d8b" />
+<img  alt="processing-sphere" src="https://github.com/user-attachments/assets/70a912ea-f18b-4316-b053-a595afcf9d8b" />
 
 which finishes showing the overall light distribution:
 
@@ -43,7 +43,7 @@ which finishes showing the overall light distribution:
 
 Next choose the Lights task and you will see this:
 
-<img width="1825" height="738" alt="lights-task" src="https://github.com/user-attachments/assets/e6311f92-90b2-480d-998f-33fe542006e4" />
+<img  alt="lights-task" src="https://github.com/user-attachments/assets/e6311f92-90b2-480d-998f-33fe542006e4" />
 
 For a 1m dome diameter, select **3D light positions on a sphere**, enter its 500mm radius here 
 
