@@ -17,3 +17,4 @@ For the impatient, just follow the [tutorial](http://github.com/cnr-isti-vclab/r
 * [RTI formats](http://github.com/cnr-isti-vclab/relight/wiki/rti-formats): offline and web friendly formats.
 * [RTI viewers](http://github.com/cnr-isti-vclab/relight/wiki/rti-viewers): how to inspect and publish an RTI.
 * [RTI panorama](http://github.com/cnr-isti-vclab/relight/wiki/rti-panoramas): very high resolution RTI using multiple datasets.
+* [Dome calibration](https://github.com/cnr-isti-vclab/relight/wiki/How-to-calibrate-dome-light-positions): how to make .dome file for an RTI dome
