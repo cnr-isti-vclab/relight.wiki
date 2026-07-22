@@ -9,4 +9,5 @@ Click the Convert button - a few seconds later a pop-up will say it has finished
 
 You can view them with top View menu and choose that new folder (here it is rt_capture_0001). It will open in your web browser.
 
-<img width="1836" height="1142" alt="converted-in-viewer" src="https://github.com/user-attachments/assets/0ab752df-be0a-405f-98ee-8623dda34173" />
+<img width="965" height="600" alt="converted-in-viewer" src="https://github.com/user-attachments/assets/92094804-5199-437a-8237-3564db37ee54" />
+
