@@ -5,6 +5,7 @@ Open relightlab and click on the "Convert RTI to Relight" button
 Select a .ptm file on the Input line - it will automatically choose Web output and an output folder.
 
 Click the Convert button - a few seconds later a pop-up will say it has finished and the folder with the output images will appear (on Win11).
+
 <img width="427" height="246" alt="converted-files" src="https://github.com/user-attachments/assets/b5c37c36-5737-43c3-9ee2-c46638ff099a" />
 
 You can view them with top View menu and choose that new folder (here it is rt_capture_0001). It will open in your web browser.
