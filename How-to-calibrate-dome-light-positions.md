@@ -20,7 +20,7 @@ The next step is to to select **Scale** on the task menu. Here you set the scale
 Select **Set new scale measurement** and click on the LEFT edge of the ball where it is clear. You can use Zoom in/out and Previous/Next image to find good images for this process. Then click on a point on the RIGHT (you can use top/bottom too). Note that on Windows mouse-scroll zooms and Ctrl-Mouse pans.
 
 Here you can see that it draws a line and can you enter the ball diameter (47.63mm for our typical snooker ball).
-Note that the scale can be set using another target such as a ruler etc.
+Note that the scale can be set using another target such as a ruler etc. If you skip this it can create problems later in processing datasets.
 ## Calibrate the light positions
 Next click on Spheres and click **New reflective sphere**.
 
